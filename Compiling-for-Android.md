@@ -1,4 +1,4 @@
-# For any platform
+## Work for any platform
 
 ### 1. Download Android Studio
 
