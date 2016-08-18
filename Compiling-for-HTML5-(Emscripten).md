@@ -1,5 +1,3 @@
-# Compiling for HTML5 with Emscripten
-
 ## Work for all platforms
 
 
