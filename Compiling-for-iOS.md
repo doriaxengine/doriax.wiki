@@ -1,5 +1,3 @@
-# Compiling for iOS
-
 ## Work only for OSX
 
 ### 1. Clone Supernova project
