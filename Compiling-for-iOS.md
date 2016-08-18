@@ -2,7 +2,7 @@
 
 ## Work only for OSX
 
-### 1. Clone this project
+### 1. Clone Supernova project
 
 Execute in terminal:
 
