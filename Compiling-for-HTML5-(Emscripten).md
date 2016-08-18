@@ -23,8 +23,18 @@ Download from: https://kripken.github.io/emscripten-site/docs/getting_started/do
 
 You can choose any destination folder in your computer.
 
-### 1. Install Emscripten
+### 3. Install Emscripten
 
 Follow instructions depending of your platform:
 
 https://kripken.github.io/emscripten-site/docs/getting_started/downloads.html#installation-instructions
+
+### 4. Compile Supernova
+
+Go to directory: ```<any_dir>/Supernova/workspaces/emscripten/```
+
+Execute in terminal:
+
+```<emscripten_dir>/emmake make -j 8```
+
+When finished you can see generated **.js** and **.html** files. You can open with any browser. 
