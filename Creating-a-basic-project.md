@@ -1,5 +1,3 @@
-# Creating a basic project
-
 In this example we will create a simple triangle. The same sample code can be used in any platform.
 
 ## 1. Using Lua
