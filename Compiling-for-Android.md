@@ -1,10 +1,27 @@
 ## Work for all platforms
 
-### 1. Download Android Studio
+### 1. Clone Supernova project
 
-Download latest version of Android Studio (https://developer.android.com/studio/install.html).
+#### For Linux or OSX:
+
+Execute in terminal:
+
+```git clone https://github.com/Deslon/Supernova.git```
+
+#### For Windows:
+
+On GitHub, navigate to the main page of the repository.
+
+Under your repository name, click **Clone or download**.
+
+### 2. Download and installAndroid Studio
+
+Download 2.2 version of Android Studio (http://tools.android.com/download/studio/canary/latest).
+
+This version still in beta, but it's necessary for external c builders support (http://tools.android.com/tech-docs/external-c-builds). Supernova uses CMake to build for Emscripten and Android.
 
 Install it following instructions.
 
+### 3. Open project
 
-### 2.
+Open Android Studio, click in "Open an existing Android Studio project" and select ```workspace/android/``` where Supernova was cloned.
