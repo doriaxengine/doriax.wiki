@@ -14,7 +14,7 @@ On GitHub, navigate to the main page of the repository.
 
 Under your repository name, click **Clone or download**.
 
-### 2. Download and installAndroid Studio
+### 2. Download and install Android Studio
 
 Download 2.2 version of Android Studio (http://tools.android.com/download/studio/canary/latest).
 
