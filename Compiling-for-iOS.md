@@ -10,5 +10,5 @@ Execute in terminal:
 
 ### 3. Open project
 
-In Supernova directory, open XCode project workspace in: ```<any_dir>/Supernova/workspaces/ios/```
+In Supernova directory, open XCode project workspace in: ```workspaces/ios/```
 
