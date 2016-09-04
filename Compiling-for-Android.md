@@ -16,9 +16,9 @@ Under your repository name, click **Clone or download**.
 
 ### 2. Download and install Android Studio
 
-Download 2.2 version of Android Studio (http://tools.android.com/download/studio/canary/latest).
+Download 2.2 (or higher) version of Android Studio (http://tools.android.com/download/studio/canary/latest).
 
-This version (or higher) is necessary for external c builders support (http://tools.android.com/tech-docs/external-c-builds). Supernova uses CMake to build for Emscripten and Android.
+This version is necessary for external c builders support (http://tools.android.com/tech-docs/external-c-builds). Supernova uses CMake to build for Emscripten and Android.
 
 Install it following instructions.
 
