@@ -25,3 +25,5 @@ Install it following instructions.
 ### 3. Open project
 
 Open Android Studio, click in "Open an existing Android Studio project" and select ```workspace/android/``` where Supernova was cloned.
+
+If asked to install Android NDK and CMake, select yes.
