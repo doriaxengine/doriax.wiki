@@ -14,7 +14,7 @@ There are 5 types of scaling mode divided by 2 categories:
 
 ### FitWidth
 
-This is **default** mode. This keeps canvas width but changes height. Canvas can be changed from original format, but only height changes.
+This is **default** mode. This keeps canvas width but floats height. Canvas can be changed from original format, but only height changes. Should be used ```getPreferedCanvasWidth()```and ```getPreferedCanvasHeight()``` to get original canvas size.
 
     Supernova.setScalingMode(S_SCALING_FITWIDTH)
 
@@ -22,7 +22,7 @@ This is **default** mode. This keeps canvas width but changes height. Canvas can
 
 ### FitHeight
 
-It is similar to FitWidth. This keeps canvas height but float width. Canvas can be changed from original format, but only width changes.
+It is similar to FitWidth. This keeps canvas height but floats width. Canvas can be changed from original format, but only width changes. Should be used ```getPreferedCanvasWidth()```and ```getPreferedCanvasHeight()``` to get original canvas size.
 
     Supernova.setScalingMode(S_SCALING_FITHEIGHT)
 
