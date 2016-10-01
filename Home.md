@@ -5,6 +5,7 @@ This is the official documentation and tutorials of Supernova. We are still in e
 ### Getting started
 
 [Creating a basic project] (Creating a basic project)
+[Screen scaling] (Screen scaling)
 
 ### Building Supernova
 
