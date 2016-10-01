@@ -4,11 +4,12 @@ This is the official documentation and tutorials of Supernova. We are still in e
 
 ### Getting started
 
-[Creating a basic project] (Creating a basic project)
+[Creating a basic project] (Creating a basic project)  
 [Screen scaling] (Screen scaling)
 
 ### Building Supernova
 
 [Compiling for Android](Compiling for Android)  
+
 [Compiling for iOS](Compiling for iOS)  
 [Compiling for HTML5 (Emscripten)](Compiling for HTML5 (Emscripten))
