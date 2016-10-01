@@ -1,6 +1,7 @@
 To handle with the variety of resolutions and screen sizes of devices, Supernova have some options to choose the better scaling mode. All project code you must declare the size of canvas:
 
-    Supernova.setCanvasSize(1000,480)
+Lua: ```Supernova.setCanvasSize(1000,480)```  
+C++: ```Supernova::setCanvasSize(1000,480)```
 
 This is the base size you must use for design your project. For 3D projects this is used only for perspective view aspect, but for 2D projects this sizes are very important to positioning objects in screen.
 
@@ -16,7 +17,8 @@ There are 5 types of scaling mode divided by 2 categories:
 
 This is **default** mode. This keeps canvas width but floats height. Canvas can be changed from original format, but only height changes. Should be used ```getPreferedCanvasWidth()```and ```getPreferedCanvasHeight()``` to get original canvas size.
 
-    Supernova.setScalingMode(S_SCALING_FITWIDTH)
+Lua: ```Supernova.setScalingMode(Supernova.SCALING_FITWIDTH)```  
+C++: ```Supernova::setScalingMode(S_SCALING_FITWIDTH)```
 
 ![Fitwidth](http://www.supernovaengine.org/imgs/Fitwidth.png)
 
@@ -24,7 +26,8 @@ This is **default** mode. This keeps canvas width but floats height. Canvas can 
 
 It is similar to FitWidth. This keeps canvas height but floats width. Canvas can be changed from original format, but only width changes. Should be used ```getPreferedCanvasWidth()```and ```getPreferedCanvasHeight()``` to get original canvas size.
 
-    Supernova.setScalingMode(S_SCALING_FITHEIGHT)
+Lua: ```Supernova.setScalingMode(Supernova.SCALING_FITHEIGHT)```  
+C++: ```Supernova::setScalingMode(S_SCALING_FITHEIGHT)```
 
 ![Fitheight](http://www.supernovaengine.org/imgs/Fitheight.png)
 
@@ -34,7 +37,8 @@ It is similar to FitWidth. This keeps canvas height but floats width. Canvas can
 
 This keeps canvas width and height but empty spaces can be show on screen.
 
-    Supernova.setScalingMode(S_SCALING_LETTERBOX)
+Lua: ```Supernova.setScalingMode(Supernova.SCALING_LETTERBOX)```  
+C++: ```Supernova::setScalingMode(S_SCALING_LETTERBOX)```
 
 ![Letterbox](http://www.supernovaengine.org/imgs/Letterbox.png)
 
@@ -42,7 +46,8 @@ This keeps canvas width and height but empty spaces can be show on screen.
 
 This keeps canvas width and height but part of canvas can be out of screen (not in visible area).
 
-    Supernova.setScalingMode(S_SCALING_CROP)
+Lua: ```Supernova.setScalingMode(Supernova.SCALING_CROP)```  
+C++: ```Supernova::setScalingMode(S_SCALING_CROP)```
 
 ![Crop](http://www.supernovaengine.org/imgs/Crop.png)
 
@@ -50,6 +55,7 @@ This keeps canvas width and height but part of canvas can be out of screen (not 
 
 This keeps canvas width and height but scene objects can deform.
 
-    Supernova.setScalingMode(S_SCALING_STRETCH)
+Lua: ```Supernova.setScalingMode(Supernova.SCALING_STRETCH)```  
+C++: ```Supernova::setScalingMode(S_SCALING_STRETCH)```
 
 ![Stretch](http://www.supernovaengine.org/imgs/Stretch.png)
