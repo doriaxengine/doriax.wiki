@@ -10,6 +10,5 @@ This is the official documentation and tutorials of Supernova. We are still in e
 ### Building Supernova
 
 [Compiling for Android](Compiling for Android)  
-
 [Compiling for iOS](Compiling for iOS)  
 [Compiling for HTML5 (Emscripten)](Compiling for HTML5 (Emscripten))
